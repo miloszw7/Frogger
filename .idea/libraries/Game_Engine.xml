@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="Game_Engine">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/Game_Engine.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/lib/Game_Engine.jar!/" />
+    </SOURCES>
+  </library>
+</component>

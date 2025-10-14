@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ActorTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-01-13T03:09:48" hostname="LAPTOP-10BM4KR5" time="1.988">
+  <properties/>
+  <testcase name="testGetWidth()" classname="ActorTest" time="1.797"/>
+  <testcase name="testGetHeight()" classname="ActorTest" time="0.007"/>
+  <testcase name="testGetIntersectingObjects()" classname="ActorTest" time="0.175"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Jan 13, 2025 3:09:48 AM com.sun.javafx.application.PlatformImpl startup
+WARNING: Unsupported JavaFX configuration: classes were loaded from 'unnamed module @2f217633'
+]]></system-err>
+</testsuite>
